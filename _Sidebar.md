@@ -1,4 +1,4 @@
-![ElParking](![El Parking](https://admin.elparking.com/images/logo_header.svg))
+[[[https://admin.elparking.com/images/logo_header.svg|alt="ElParking"|height=210px|width=210px]]](https://elparking.com)
 
 El Parking
 
